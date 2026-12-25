@@ -1,0 +1,14 @@
+{
+  "name": "node-app-deploy-gh-actions",
+  "version": "1.0.0",
+  "description": "Node.js Express CI/CD practice with GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": { "node": ">=20" }
+}
